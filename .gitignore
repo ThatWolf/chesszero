@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+build/
+dist/
+
+# Environments
+.venv/
+venv/
+
+# Training output and saved models (large files)
+data/
+checkpoints/
+*.pt
+*.pth
+*.onnx
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
